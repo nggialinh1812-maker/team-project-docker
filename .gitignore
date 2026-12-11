@@ -1,0 +1,7 @@
+@"
+node_modules/
+laravel-app/vendor/
+laravel-app/.env
+laravel-app/storage/*.key
+.DS_Store
+"@ | Set-Content -Path .gitignore -Encoding utf8
